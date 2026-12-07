@@ -7,3 +7,7 @@ def  f1():
 f1()
 #print(a)
 print(b)
+
+'''
+20
+'''
