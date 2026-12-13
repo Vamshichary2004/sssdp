@@ -1,0 +1,6 @@
+a = input('Enter  list  :  ')
+print(type(a))
+print(a)
+b = eval(a)
+print(b)
+print(type(b))

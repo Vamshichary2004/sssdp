@@ -1,0 +1,6 @@
+a = (10 , 20 , 15, 18)
+b = list(a)
+print(b)
+print(type(b))
+print(a  is  b)
+print(a == b)
